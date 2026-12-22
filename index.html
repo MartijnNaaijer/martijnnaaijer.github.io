@@ -30,6 +30,9 @@ a { color: var(--link); text-underline-offset: .18em; text-decoration-thickness:
 a:hover { text-decoration-thickness: 2px; }
 a:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
 article .texts { font-size: .95rem; color: var(--soft); }
+.with-cover { display: flex; gap: 1.5rem; align-items: flex-start; }
+.with-cover > a { flex: 0 0 auto; }
+.with-cover img { display: block; width: clamp(7rem, 24vw, 10.5rem); height: auto; }
 footer { border-top: 1px solid var(--line); padding-top: 1.25rem; color: var(--soft); font-size: .95rem; }
 footer p { margin: 0 0 .5rem; max-width: 44rem; }
 @media (max-width: 40rem) {
@@ -61,6 +64,19 @@ footer p { margin: 0 0 .5rem; max-width: 44rem; }
       <h3><a href="https://research.vu.nl/en/publications/clause-structure-variation-in-biblical-hebrew-a-quantitative-appr/">Clause Structure Variation in Biblical Hebrew: A Quantitative Approach</a></h3>
       <p>Vrije Universiteit Amsterdam, 2020.</p>
       <p class="texts"><a href="https://github.com/MartijnNaaijer/phdthesis">Scripts and data</a></p>
+    </article>
+  </div>
+</section>
+<section>
+  <h2>Special issue</h2>
+  <div>
+    <article class="with-cover">
+      <a href="https://tidsskrift.dk/hiphilnovum/issue/view/14111" tabindex="-1" aria-hidden="true"><img src="well-woven-query-cover.png" width="510" height="720" alt=""></a>
+      <div>
+        <h3><a href="https://tidsskrift.dk/hiphilnovum/issue/view/14111">A Well-Woven Query: Essays on Data and Ancient Texts in Honour of Dirk Roorda</a></h3>
+        <p>Edited by Martijn Naaijer and Christian Canu Højgaard.</p>
+        <p class="texts">HIPHIL Novum, vol. 11, issue 3 (2026)</p>
+      </div>
     </article>
   </div>
 </section>
